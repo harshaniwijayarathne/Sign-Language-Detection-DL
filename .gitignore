@@ -229,3 +229,11 @@ models/
 *.npy
 *.mp4
 .env
+
+dataset_images/
+processed_data/
+*.npz
+*.zip
+*.jpg
+*.jpeg
+*.png
